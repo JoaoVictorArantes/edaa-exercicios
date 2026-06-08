@@ -1,0 +1,7 @@
+fn fibonacci_recursivo(n: i32) -> i32 {
+    if n <= 1 {
+        return n;
+    }
+    fibonacci_recursivo(n - 1) + fibonacci_recursivo(n - 2)
+}
+// A complexidade deste código é O(2^n) devido à natureza recursiva da função, onde cada chamada gera duas novas chamadas, resultando em um crescimento exponencial do número de chamadas à medida que n aumenta.
